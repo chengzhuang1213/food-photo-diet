@@ -1,0 +1,31 @@
+{
+  "name": "food-photo-diet-mvp",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo/AppEntry",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "server": "npm --prefix server run dev",
+    "web": "expo start --web",
+    "webapp": "npm --prefix web run dev",
+    "webapp:build": "npm --prefix web run build"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "~54.0.0",
+    "expo-file-system": "~19.0.23",
+    "expo-image-picker": "~17.0.11",
+    "react": "19.1.0",
+    "react-native": "0.81.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "typescript": "~5.9.2"
+  }
+}

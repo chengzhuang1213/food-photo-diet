@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+dist/
+web/dist/
+server/node_modules/
+web/node_modules/
+package-lock.json
+npm-debug.log*
+.env
+server/.env
+.DS_Store

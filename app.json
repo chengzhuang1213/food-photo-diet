@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Diet Photo Log",
+    "slug": "food-photo-diet-mvp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "experiments": {
+      "reactCompiler": true
+    },
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F7FAF8"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Select food photos to create diet records."
+      }
+    },
+    "android": {
+      "permissions": [
+        "READ_MEDIA_IMAGES",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
